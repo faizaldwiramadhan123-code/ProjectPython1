@@ -1,7 +1,6 @@
 print("=" * 25 , "KALKULATOR" , "=" * 25)
 
 while True:
-    # Input angka diletakkan di dalam loop agar bisa terus mengulang
     try:
         a = float(input("\nANGKA PERTAMA : "))
         b = float(input("ANGKA KEDUA   : "))
@@ -18,7 +17,6 @@ while True:
 
     op = input("Pilih Operator (1-5): ")
 
-    # Logika perhitungan harus sejajar (indentasi) di dalam while
     if op == "+" or op == "1": 
         print(f"Hasil : {a + b}")
     elif op == "-" or op == "2":
